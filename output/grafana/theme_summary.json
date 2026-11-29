@@ -1,9 +1,5 @@
 [
   {
-    "business_theme": "Achat de nouveaux serveurs / compute",
-    "count": 1
-  },
-  {
     "business_theme": "Besoin infrastructure à qualifier",
     "count": 8
   },
@@ -13,15 +9,15 @@
   },
   {
     "business_theme": "Migration / rapatriement cloud",
-    "count": 3
+    "count": 2
   },
   {
     "business_theme": "Modernisation datacenter / salle IT",
-    "count": 1
+    "count": 2
   },
   {
     "business_theme": "Renfort de compétences / recrutement IT",
-    "count": 3
+    "count": 2
   },
   {
     "business_theme": "Renouvellement / changement d'infrastructure",
@@ -33,6 +29,6 @@
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 10
+    "count": 8
   }
 ]

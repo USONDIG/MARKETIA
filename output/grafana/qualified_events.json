@@ -1,5 +1,29 @@
 [
   {
+    "event_date": "2026-11-29T20:31:03+00:00",
+    "source": "ARBEITNOW",
+    "event_type": "job_posting",
+    "company_name": "B1 Medical",
+    "siren": "682003991",
+    "country": null,
+    "title": "Mitarbeiter Marketing (m/w/d)",
+    "url": "https://www.arbeitnow.com/jobs/companies/b1-medical/mitarbeiter-marketing-dusseldorf-462018",
+    "collected_at": "2026-11-29T23:10:22.868196+00:00",
+    "detected_signals": "Recrutement Infrastructure / IA,Media / Video / Gaming,Recrutement technique recent"
+  },
+  {
+    "event_date": "2026-11-29T18:40:15+00:00",
+    "source": "ARBEITNOW",
+    "event_type": "job_posting",
+    "company_name": "The Exploration Company",
+    "siren": "900427857",
+    "country": null,
+    "title": "Project Security Officer",
+    "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/project-security-officer-bordeaux-199297",
+    "collected_at": "2026-11-29T23:10:22.892247+00:00",
+    "detected_signals": "Datacenter / Salle IT,Reseau Datacenter,Finance / FinTech / Assurance"
+  },
+  {
     "event_date": "2026-11-29T12:55:22+00:00",
     "source": "ARBEITNOW",
     "event_type": "job_posting",
@@ -8,7 +32,7 @@
     "country": null,
     "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
     "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-london-156311",
-    "collected_at": "2026-11-29T14:17:30.791468+00:00",
+    "collected_at": "2026-11-29T23:10:23.329196+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Stockage / Backup,IA / Machine Learning,Media / Video / Gaming,Recrutement technique recent"
   },
   {
@@ -18,22 +42,10 @@
     "company_name": "celonis",
     "siren": "885330423",
     "country": null,
-    "title": "Lead Deployment Architect - AI",
-    "url": "https://www.arbeitnow.com/jobs/companies/celonis/lead-deployment-architect-ai-munich-390164",
-    "collected_at": "2026-11-29T14:17:30.770044+00:00",
-    "detected_signals": "Finance / FinTech / Assurance,IA / Machine Learning,Industrie 4.0,Media / Video / Gaming"
-  },
-  {
-    "event_date": "2026-11-29T00:55:14+00:00",
-    "source": "ARBEITNOW",
-    "event_type": "job_posting",
-    "company_name": "Algolia",
-    "siren": "788680858",
-    "country": null,
-    "title": "Senior Software Engineer, Understanding",
-    "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
-    "collected_at": "2026-11-29T14:17:30.812862+00:00",
-    "detected_signals": "Recrutement Infrastructure / IA,Stockage / Backup,IA / Machine Learning,Recrutement technique recent"
+    "title": "Senior Account Executive Life Sciences & Pharma",
+    "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-account-executive-life-sciences-pharma-paris-130661",
+    "collected_at": "2026-11-29T23:10:23.127817+00:00",
+    "detected_signals": "IA / Machine Learning,Industrie 4.0,Media / Video / Gaming"
   },
   {
     "event_date": "2026-11-29T00:55:14+00:00",
@@ -44,20 +56,20 @@
     "country": null,
     "title": "Management Consulting, Senior Consultant",
     "url": "https://www.arbeitnow.co.uk/jobs/companies/teneo/management-consulting-senior-consultant-london-44811",
-    "collected_at": "2026-11-29T14:17:31.055842+00:00",
+    "collected_at": "2026-11-29T23:10:23.566313+00:00",
     "detected_signals": "Reseau Datacenter,Finance / FinTech / Assurance,Sante / HealthTech"
   },
   {
-    "event_date": "2026-11-29T00:40:12+00:00",
+    "event_date": "2026-11-29T00:55:14+00:00",
     "source": "ARBEITNOW",
     "event_type": "job_posting",
-    "company_name": "Street Group",
-    "siren": "808977821",
+    "company_name": "Algolia",
+    "siren": "788680858",
     "country": null,
-    "title": "Head of Brand Marketing",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/head-of-brand-marketing-manchester-278571",
-    "collected_at": "2026-11-29T14:17:31.058177+00:00",
-    "detected_signals": "Stockage / Backup,Media / Video / Gaming"
+    "title": "Senior Software Engineer, Understanding",
+    "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
+    "collected_at": "2026-11-29T23:10:23.130304+00:00",
+    "detected_signals": "Recrutement Infrastructure / IA,Stockage / Backup,IA / Machine Learning,Recrutement technique recent"
   },
   {
     "event_date": "2026-11-28T18:55:17+00:00",
@@ -68,7 +80,7 @@
     "country": null,
     "title": "Account Executive, New Business",
     "url": "https://www.arbeitnow.fr/jobs/companies/anaplan/account-executive-new-business-paris-321140",
-    "collected_at": "2026-11-29T14:17:30.814312+00:00",
+    "collected_at": "2026-11-29T23:10:23.131630+00:00",
     "detected_signals": "Reseau Datacenter,IA / Machine Learning,Media / Video / Gaming,Sante / HealthTech"
   },
   {
@@ -80,7 +92,7 @@
     "country": null,
     "title": "Senior Data Product Manager - Growth",
     "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/senior-data-product-manager-growth-paris-103784",
-    "collected_at": "2026-11-29T14:17:30.814957+00:00",
+    "collected_at": "2026-11-29T23:10:23.132210+00:00",
     "detected_signals": "Reseau Datacenter,Stockage / Backup,IA / Machine Learning,Media / Video / Gaming"
   },
   {
@@ -92,7 +104,7 @@
     "country": null,
     "title": "Senior Software Engineer — AI-Native Engineering (XTM Foundation)",
     "url": "https://www.arbeitnow.fr/jobs/companies/filigran/senior-software-engineer-ai-native-engineering-xtm-foundation-france-305182",
-    "collected_at": "2026-11-29T14:17:30.816706+00:00",
+    "collected_at": "2026-11-29T23:10:23.133850+00:00",
     "detected_signals": "Serveurs / Compute,IA / Machine Learning"
   },
   {
@@ -104,7 +116,7 @@
     "country": null,
     "title": "Platform / DevOps Engineer",
     "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/platform-devops-engineer-paris-290124",
-    "collected_at": "2026-11-29T14:17:30.820846+00:00",
+    "collected_at": "2026-11-29T23:10:23.137710+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Reseau Datacenter,Serveurs / Compute,Stockage / Backup,Finance / FinTech / Assurance,Recrutement technique recent"
   },
   {
@@ -116,8 +128,20 @@
     "country": null,
     "title": "Stage - Rénovation énergétique & Travaux",
     "url": "https://www.arbeitnow.fr/jobs/companies/matera/stage-renovation-energetique-travaux-paris-396757",
-    "collected_at": "2026-11-29T14:17:30.821053+00:00",
+    "collected_at": "2026-11-29T23:10:23.137876+00:00",
     "detected_signals": "Reseau Datacenter,Stockage / Backup"
+  },
+  {
+    "event_date": "2026-11-28T06:40:11+00:00",
+    "source": "ARBEITNOW",
+    "event_type": "job_posting",
+    "company_name": "Qonto",
+    "siren": "819489626",
+    "country": null,
+    "title": "Legal Intern - Corporate and M&A (6 months)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-116466",
+    "collected_at": "2026-11-29T23:10:23.344615+00:00",
+    "detected_signals": "Finance / FinTech / Assurance,IA / Machine Learning"
   },
   {
     "event_date": "2026-11-28T06:40:11+00:00",
@@ -128,20 +152,8 @@
     "country": null,
     "title": "Senior/Staff AI Engineer - Python (x/f/m)",
     "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-ai-engineer-python-levallois-perret-69448",
-    "collected_at": "2026-11-29T14:17:30.821533+00:00",
+    "collected_at": "2026-11-29T23:10:23.138323+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Finance / FinTech / Assurance,IA / Machine Learning,Recrutement technique recent"
-  },
-  {
-    "event_date": "2026-11-28T03:07:34+00:00",
-    "source": "ARBEITNOW",
-    "event_type": "job_posting",
-    "company_name": "Spotify",
-    "siren": "511930729",
-    "country": null,
-    "title": "Senior Machine Learning Engineering Manager - Content Platform",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/spotify/senior-machine-learning-engineering-manager-content-platform-london-55273",
-    "collected_at": "2026-11-29T14:17:31.531560+00:00",
-    "detected_signals": "Recrutement Infrastructure / IA,IA / Machine Learning,Media / Video / Gaming,Recrutement technique recent"
   },
   {
     "event_date": "2026-11-28T03:07:33+00:00",
@@ -152,20 +164,8 @@
     "country": null,
     "title": "Chief of Staff - CDI - Theodo Data & AI - Paris",
     "url": "https://www.arbeitnow.fr/jobs/companies/theodo/chief-of-staff-cdi-theodo-data-ai-paris-347619",
-    "collected_at": "2026-11-29T14:17:31.069888+00:00",
+    "collected_at": "2026-11-29T23:10:23.347479+00:00",
     "detected_signals": "Reseau Datacenter,Serveurs / Compute,Stockage / Backup,IA / Machine Learning"
-  },
-  {
-    "event_date": "2026-11-28T00:40:13+00:00",
-    "source": "ARBEITNOW",
-    "event_type": "job_posting",
-    "company_name": "The Exploration Company",
-    "siren": "900427857",
-    "country": null,
-    "title": "Fluid Systems Development Engineer",
-    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/fluid-systems-development-engineer-munich-101660",
-    "collected_at": "2026-11-29T14:17:31.033324+00:00",
-    "detected_signals": "Stockage / Backup,Industrie 4.0"
   },
   {
     "event_date": "2026-11-28T00:31:23+00:00",
@@ -176,7 +176,7 @@
     "country": null,
     "title": "Account Manager (H/F)",
     "url": "https://www.arbeitnow.fr/jobs/companies/centreon/account-manager-h-f-paris-127336",
-    "collected_at": "2026-11-29T14:17:31.071208+00:00",
+    "collected_at": "2026-11-29T23:10:23.348706+00:00",
     "detected_signals": "Datacenter / Salle IT,Reseau Datacenter,Stockage / Backup,Hebergement / MSP / Cloud prive"
   },
   {
@@ -188,20 +188,8 @@
     "country": null,
     "title": "AML Compliance Senior Officer",
     "url": "https://www.arbeitnow.fr/jobs/companies/swile/aml-compliance-senior-officer-paris-france-52158",
-    "collected_at": "2026-11-29T14:17:31.071736+00:00",
+    "collected_at": "2026-11-29T23:10:23.349133+00:00",
     "detected_signals": "GPU / HPC / IA,Stockage / Backup,Finance / FinTech / Assurance"
-  },
-  {
-    "event_date": "2026-11-27T21:51:22+00:00",
-    "source": "ARBEITNOW",
-    "event_type": "job_posting",
-    "company_name": "celebrate company GmbH",
-    "siren": "499748259",
-    "country": null,
-    "title": "Senior DevOps Engineer (m/w/d)",
-    "url": "https://www.arbeitnow.com/jobs/companies/celebrate-company-gmbh/remote-senior-devops-engineer-hamburg-216097",
-    "collected_at": "2026-11-29T14:17:31.036592+00:00",
-    "detected_signals": "Recrutement Infrastructure / IA,Hebergement / MSP / Cloud prive,Recrutement technique recent"
   },
   {
     "event_date": "2026-11-27T18:55:29+00:00",
@@ -212,7 +200,7 @@
     "country": null,
     "title": "AI Architect",
     "url": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-architect-zurich-231457",
-    "collected_at": "2026-11-29T14:17:30.830680+00:00",
+    "collected_at": "2026-11-29T23:10:23.825120+00:00",
     "detected_signals": "FinOps / Cloud Repatriation,Reseau Datacenter,Stockage / Backup,IA / Machine Learning"
   },
   {
@@ -224,7 +212,7 @@
     "country": null,
     "title": "Ingénieur réseau et sécurité des systèmes d'information H/F",
     "url": "https://www.arbeitnow.fr/jobs/companies/n2jsoft/ingenieur-reseau-et-securite-des-systemes-dinformation-h-f-lyon-177748",
-    "collected_at": "2026-11-29T14:17:31.312361+00:00",
+    "collected_at": "2026-11-29T23:10:23.577370+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Reseau Datacenter,Serveurs / Compute,Stockage / Backup,Virtualisation / Private Cloud,Finance / FinTech / Assurance,Recrutement technique recent"
   },
   {
@@ -236,20 +224,8 @@
     "country": null,
     "title": "Staff DevOps Engineer, AI Security",
     "url": "https://www.arbeitnow.nl/jobs/companies/zscaler/staff-devops-engineer-ai-security-105468",
-    "collected_at": "2026-11-29T14:17:30.845324+00:00",
+    "collected_at": "2026-11-29T23:10:23.367139+00:00",
     "detected_signals": "Datacenter / Salle IT,GPU / HPC / IA,Recrutement Infrastructure / IA,Reseau Datacenter,Stockage / Backup,IA / Machine Learning,Recrutement technique recent"
-  },
-  {
-    "event_date": "2026-11-27T09:55:19+00:00",
-    "source": "ARBEITNOW",
-    "event_type": "job_posting",
-    "company_name": "sumup",
-    "siren": "801111030",
-    "country": null,
-    "title": "Senior Software Engineer – Observability",
-    "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-software-engineer-observability-berlin-21628",
-    "collected_at": "2026-11-29T14:17:31.514663+00:00",
-    "detected_signals": "Recrutement Infrastructure / IA,Finance / FinTech / Assurance,Recrutement technique recent"
   },
   {
     "event_date": "2026-11-27T03:08:21+00:00",
@@ -260,7 +236,7 @@
     "country": null,
     "title": "Application Operations Engineer",
     "url": "https://www.arbeitnow.fr/jobs/companies/outsight/application-operations-engineer-paris-325531",
-    "collected_at": "2026-11-29T14:17:31.537401+00:00",
+    "collected_at": "2026-11-29T23:10:23.811504+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Reseau Datacenter,Stockage / Backup,Industrie 4.0,Logistique automatisee,Recrutement technique recent"
   },
   {
@@ -272,7 +248,7 @@
     "country": null,
     "title": "Product Owner (H/F/N)",
     "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/product-owner-paris-418069",
-    "collected_at": "2026-11-29T14:17:31.538679+00:00",
+    "collected_at": "2026-11-29T23:10:23.812722+00:00",
     "detected_signals": "GPU / HPC / IA,Stockage / Backup,IA / Machine Learning,Media / Video / Gaming"
   },
   {
@@ -284,7 +260,7 @@
     "country": null,
     "title": "Senior DevSecOps Engineer",
     "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-senior-devsecops-engineer-349434",
-    "collected_at": "2026-11-29T14:17:31.539081+00:00",
+    "collected_at": "2026-11-29T23:10:23.813095+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Reseau Datacenter,Finance / FinTech / Assurance,Recrutement technique recent"
   },
   {
@@ -296,7 +272,7 @@
     "country": null,
     "title": "Chargé F/H de coordination et de gestion de projet de recherche en mobilité éco-responsable et autonome",
     "url": "https://www.arbeitnow.fr/jobs/companies/universite-de-technologie-de-compiegne/charge-f-h-de-coordination-et-de-gestion-de-projet-de-recherche-en-mobilite-eco-responsable-et-autonome-compiegne-83790",
-    "collected_at": "2026-11-29T14:17:31.542502+00:00",
+    "collected_at": "2026-11-29T23:10:23.816354+00:00",
     "detected_signals": "Reseau Datacenter,Stockage / Backup,IA / Machine Learning"
   },
   {
@@ -308,7 +284,7 @@
     "country": null,
     "title": "Architecte SIC PPNR - 3922 H/F",
     "url": "https://www.arbeitnow.fr/jobs/companies/agence-de-services-et-de-paiement/architecte-sic-ppnr-3922-h-f-montreuil-36314",
-    "collected_at": "2026-11-29T14:17:31.542769+00:00",
+    "collected_at": "2026-11-29T23:10:23.816613+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Reseau Datacenter,Stockage / Backup,Recrutement technique recent"
   },
   {
@@ -320,7 +296,7 @@
     "country": null,
     "title": "Senior Backend Engineer",
     "url": "https://www.arbeitnow.fr/jobs/companies/ledger/senior-backend-engineer-paris-80207",
-    "collected_at": "2026-11-29T14:17:31.543267+00:00",
+    "collected_at": "2026-11-29T23:10:23.817064+00:00",
     "detected_signals": "Recrutement Infrastructure / IA,Finance / FinTech / Assurance,Media / Video / Gaming,Recrutement technique recent"
   },
   {
@@ -332,7 +308,7 @@
     "country": null,
     "title": "Senior Software & Cloud Engineer (H/F)",
     "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/senior-software-cloud-engineer-h-f-puteaux-435091",
-    "collected_at": "2026-11-29T14:17:31.543787+00:00",
+    "collected_at": "2026-11-29T23:10:23.817515+00:00",
     "detected_signals": "FinOps / Cloud Repatriation,Recrutement Infrastructure / IA,Reseau Datacenter,Stockage / Backup,IA / Machine Learning,Media / Video / Gaming,Recrutement technique recent"
   },
   {
@@ -344,19 +320,31 @@
     "country": null,
     "title": "Account Executive, Mid-Market (France)",
     "url": "https://www.arbeitnow.fr/jobs/companies/docebo/account-executive-mid-market-france-paris-315170",
-    "collected_at": "2026-11-29T14:17:31.544380+00:00",
+    "collected_at": "2026-11-29T23:10:23.818026+00:00",
     "detected_signals": "Reseau Datacenter,Stockage / Backup,IA / Machine Learning"
   },
   {
-    "event_date": "2026-11-26T12:07:42+00:00",
+    "event_date": "2026-11-25T18:55:31+00:00",
     "source": "ARBEITNOW",
     "event_type": "job_posting",
-    "company_name": "Equativ",
-    "siren": "487613481",
+    "company_name": "hellofresh",
+    "siren": "881683221",
     "country": null,
-    "title": "Senior SecOps Engineer",
-    "url": "https://www.arbeitnow.fr/jobs/companies/equativ/senior-secops-engineer-paris-272358",
-    "collected_at": "2026-11-29T14:17:31.780860+00:00",
-    "detected_signals": "FinOps / Cloud Repatriation,Recrutement Infrastructure / IA,Finance / FinTech / Assurance,Recrutement technique recent"
+    "title": "Senior Director, HR - Field Operations (Europe)",
+    "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-director-hr-field-operations-europe-amsterdam-270249",
+    "collected_at": "2026-11-29T23:10:23.377776+00:00",
+    "detected_signals": "Reseau Datacenter,IA / Machine Learning,Logistique automatisee"
+  },
+  {
+    "event_date": "2026-11-25T03:43:14+00:00",
+    "source": "ARBEITNOW",
+    "event_type": "job_posting",
+    "company_name": "Sierra",
+    "siren": "334224482",
+    "country": null,
+    "title": "Strategist, Agent Development (Dutch speaking)",
+    "url": "https://www.arbeitnow.nl/jobs/companies/sierra/strategist-agent-development-dutch-speaking-amsterdam-423293",
+    "collected_at": "2026-11-29T23:10:23.612224+00:00",
+    "detected_signals": "Stockage / Backup,Finance / FinTech / Assurance,IA / Machine Learning,Sante / HealthTech"
   }
 ]
