@@ -1,6 +1,10 @@
 [
   {
     "priority": "LOW",
-    "count": 17
+    "count": 39
+  },
+  {
+    "priority": "WATCH",
+    "count": 3
   }
 ]
