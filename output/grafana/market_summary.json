@@ -1,34 +1,10 @@
 [
   {
-    "label": "Datacenter / Salle IT",
-    "count": 3
-  },
-  {
-    "label": "FinOps / Cloud Repatriation",
+    "label": "Reseau Datacenter",
     "count": 2
   },
   {
-    "label": "GPU / HPC / IA",
-    "count": 3
-  },
-  {
-    "label": "Recrutement Infrastructure / IA",
-    "count": 13
-  },
-  {
-    "label": "Reseau Datacenter",
-    "count": 17
-  },
-  {
-    "label": "Serveurs / Compute",
-    "count": 4
-  },
-  {
     "label": "Stockage / Backup",
-    "count": 17
-  },
-  {
-    "label": "Virtualisation / Private Cloud",
-    "count": 1
+    "count": 3
   }
 ]
