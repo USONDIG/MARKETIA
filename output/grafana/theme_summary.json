@@ -1,11 +1,11 @@
 [
   {
     "business_theme": "Besoin infrastructure à qualifier",
-    "count": 8
+    "count": 9
   },
   {
     "business_theme": "GPU / IA / HPC",
-    "count": 13
+    "count": 12
   },
   {
     "business_theme": "Migration / rapatriement cloud",
@@ -29,6 +29,6 @@
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 8
+    "count": 7
   }
 ]

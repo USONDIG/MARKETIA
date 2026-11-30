@@ -13,11 +13,11 @@
   },
   {
     "label": "Recrutement Infrastructure / IA",
-    "count": 12
+    "count": 13
   },
   {
     "label": "Reseau Datacenter",
-    "count": 18
+    "count": 17
   },
   {
     "label": "Serveurs / Compute",
@@ -25,7 +25,7 @@
   },
   {
     "label": "Stockage / Backup",
-    "count": 18
+    "count": 17
   },
   {
     "label": "Virtualisation / Private Cloud",
