@@ -1,5 +1,35 @@
 [
   {
+    "company_name": "STRADA ACTION",
+    "siren": "517401212",
+    "source": "BODACC",
+    "country": "FR",
+    "event_date": "2009-10-27",
+    "signal_type": "market",
+    "label": "Reseau Datacenter",
+    "strength": 0.67,
+    "weight": 18.0,
+    "matched_terms": "[\"reseau\"]",
+    "title": "Créations",
+    "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090207744",
+    "detected_at": "2026-12-02T09:04:00.631112+00:00"
+  },
+  {
+    "company_name": "STRADA ACTION",
+    "siren": "517401212",
+    "source": "BODACC",
+    "country": "FR",
+    "event_date": "2009-10-27",
+    "signal_type": "timing",
+    "label": "Evenement entreprise recent",
+    "strength": 0.05,
+    "weight": 12.0,
+    "matched_terms": "[\"BODACC\"]",
+    "title": "Créations",
+    "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090207744",
+    "detected_at": "2026-12-02T09:04:00.631112+00:00"
+  },
+  {
     "company_name": "LA SAS TESTEDIS",
     "siren": "515369783",
     "source": "BODACC",
@@ -12,7 +42,7 @@
     "matched_terms": "[\"san\"]",
     "title": "Créations",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090207298",
-    "detected_at": "2026-12-01T07:46:14.963913+00:00"
+    "detected_at": "2026-12-02T09:04:00.461692+00:00"
   },
   {
     "company_name": "LA SAS TESTEDIS",
@@ -27,7 +57,7 @@
     "matched_terms": "[\"BODACC\"]",
     "title": "Créations",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090207298",
-    "detected_at": "2026-12-01T07:46:14.963913+00:00"
+    "detected_at": "2026-12-02T09:04:00.461692+00:00"
   },
   {
     "company_name": "GROUPE SEB RETAILING, GROUPE SEB FRANCE",
@@ -42,7 +72,7 @@
     "matched_terms": "[\"stockage\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A200900551148",
-    "detected_at": "2026-12-01T07:46:13.502240+00:00"
+    "detected_at": "2026-12-02T09:03:59.026048+00:00"
   },
   {
     "company_name": "GROUPE SEB RETAILING, GROUPE SEB FRANCE",
@@ -57,7 +87,7 @@
     "matched_terms": "[\"BODACC\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A200900551148",
-    "detected_at": "2026-12-01T07:46:13.502240+00:00"
+    "detected_at": "2026-12-02T09:03:59.026048+00:00"
   },
   {
     "company_name": "IDEX ENERGIES, SOCIETE PARISIENNE D'EXPLOITATION DE CHAUFFAGE",
@@ -72,52 +102,7 @@
     "matched_terms": "[\"BODACC\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A200900521937",
-    "detected_at": "2026-12-01T07:46:12.482385+00:00"
-  },
-  {
-    "company_name": "L'AGENCE DE PROTECTION",
-    "siren": "510605454",
-    "source": "BODACC",
-    "country": "FR",
-    "event_date": "2009-03-15",
-    "signal_type": "timing",
-    "label": "Evenement entreprise recent",
-    "strength": 0.05,
-    "weight": 12.0,
-    "matched_terms": "[\"BODACC\"]",
-    "title": "Créations",
-    "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090052150",
-    "detected_at": "2026-12-01T07:46:12.309651+00:00"
-  },
-  {
-    "company_name": "LES HEBIHENS",
-    "siren": "510782535",
-    "source": "BODACC",
-    "country": "FR",
-    "event_date": "2009-03-12",
-    "signal_type": "sector",
-    "label": "Logistique automatisee",
-    "strength": 0.65,
-    "weight": 12.0,
-    "matched_terms": "[\"logistique\"]",
-    "title": "Créations",
-    "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090050992",
-    "detected_at": "2026-12-01T07:46:11.952281+00:00"
-  },
-  {
-    "company_name": "LES HEBIHENS",
-    "siren": "510782535",
-    "source": "BODACC",
-    "country": "FR",
-    "event_date": "2009-03-12",
-    "signal_type": "timing",
-    "label": "Evenement entreprise recent",
-    "strength": 0.05,
-    "weight": 12.0,
-    "matched_terms": "[\"BODACC\"]",
-    "title": "Créations",
-    "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090050992",
-    "detected_at": "2026-12-01T07:46:11.952281+00:00"
+    "detected_at": "2026-12-02T09:03:58.021367+00:00"
   },
   {
     "company_name": "MARTEK POWER F, EMERSON NETWORK POWER ENERGY SYSTEMS",
@@ -132,7 +117,7 @@
     "matched_terms": "[\"san\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090050978",
-    "detected_at": "2026-12-01T07:46:11.941924+00:00"
+    "detected_at": "2026-12-02T09:03:57.483959+00:00"
   },
   {
     "company_name": "MARTEK POWER F, EMERSON NETWORK POWER ENERGY SYSTEMS",
@@ -147,7 +132,7 @@
     "matched_terms": "[\"network\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090050978",
-    "detected_at": "2026-12-01T07:46:11.941924+00:00"
+    "detected_at": "2026-12-02T09:03:57.483959+00:00"
   },
   {
     "company_name": "MARTEK POWER F, EMERSON NETWORK POWER ENERGY SYSTEMS",
@@ -162,7 +147,7 @@
     "matched_terms": "[\"BODACC\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20090050978",
-    "detected_at": "2026-12-01T07:46:11.941924+00:00"
+    "detected_at": "2026-12-02T09:03:57.483959+00:00"
   },
   {
     "company_name": "MONEYGRAM FRANCE SA, LA PERLE DE LA TELEPHONIE",
@@ -177,6 +162,6 @@
     "matched_terms": "[\"BODACC\"]",
     "title": "Ventes et cessions",
     "url": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A200900501634",
-    "detected_at": "2026-12-01T07:46:11.532568+00:00"
+    "detected_at": "2026-12-02T09:03:57.063568+00:00"
   }
 ]

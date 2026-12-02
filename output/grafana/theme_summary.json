@@ -1,7 +1,11 @@
 [
   {
     "business_theme": "Besoin infrastructure à qualifier",
-    "count": 10
+    "count": 8
+  },
+  {
+    "business_theme": "Réseau / datacenter",
+    "count": 1
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
