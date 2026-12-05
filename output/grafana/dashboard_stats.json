@@ -1,11 +1,11 @@
 [
   {
-    "generated_at": "2026-12-04T19:53:33Z",
+    "generated_at": "2026-12-05T04:34:01Z",
     "target_rule": "Industry + commerce + services + public administration, FR, 50+ salaries",
     "discovery_entities": 1000,
     "discovery_high": 0,
-    "discovery_medium": 261,
-    "identified_or_better": 1,
+    "discovery_medium": 255,
+    "identified_or_better": 2,
     "qualified_from_discovery": 1,
     "opportunities": 17,
     "critical": 0,

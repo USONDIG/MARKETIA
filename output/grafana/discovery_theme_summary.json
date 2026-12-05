@@ -1,15 +1,15 @@
 [
   {
     "business_theme": "Achat de nouveaux serveurs / compute",
-    "count": 40
+    "count": 43
   },
   {
     "business_theme": "Appel d'offres / achat imminent",
-    "count": 250
+    "count": 247
   },
   {
     "business_theme": "Besoin infrastructure à qualifier",
-    "count": 111
+    "count": 107
   },
   {
     "business_theme": "GPU / IA / HPC",
@@ -21,7 +21,7 @@
   },
   {
     "business_theme": "Modernisation datacenter / salle IT",
-    "count": 21
+    "count": 20
   },
   {
     "business_theme": "Projet de transformation / nouveau site",
@@ -29,7 +29,7 @@
   },
   {
     "business_theme": "Renfort de compétences / recrutement IT",
-    "count": 53
+    "count": 52
   },
   {
     "business_theme": "Renouvellement / changement d'infrastructure",
@@ -37,11 +37,11 @@
   },
   {
     "business_theme": "Réseau / datacenter",
-    "count": 53
+    "count": 50
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 253
+    "count": 262
   },
   {
     "business_theme": "Support / maintenance / services managés",
