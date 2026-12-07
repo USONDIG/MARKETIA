@@ -1,0 +1,38 @@
+[
+  {
+    "entity_key": "534980537",
+    "siren": "534980537",
+    "company_name": "GPV FRANCE, OCCITANE ENVELOPPES",
+    "full_name": "Caterina Caorsi",
+    "job_title": "Category Manager IT",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://it.linkedin.com/in/caterina-caorsi-6706a825b",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://it.linkedin.com/in/caterina-caorsi-6706a825b",
+    "confidence": 74.0,
+    "verified_at": "2026-12-06T23:32:21.544602+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-06T23:32:21.544646+00:00"
+  },
+  {
+    "entity_key": "404969552",
+    "siren": "404969552",
+    "company_name": "MARTEK POWER F, EMERSON NETWORK POWER ENERGY SYSTEMS",
+    "full_name": "Courtney Emerson",
+    "job_title": "IT Procurement Manager",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://www.linkedin.com/in/courtney-emerson-179982b1",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://www.linkedin.com/in/courtney-emerson-179982b1",
+    "confidence": 74.0,
+    "verified_at": "2026-12-06T23:29:48.879478+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-06T23:29:48.879520+00:00"
+  }
+]
