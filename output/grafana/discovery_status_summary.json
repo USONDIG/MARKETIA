@@ -1,10 +1,14 @@
 [
   {
     "status": "DISCOVERED",
-    "count": 999
+    "count": 907
+  },
+  {
+    "status": "ENRICHED",
+    "count": 75
   },
   {
     "status": "QUALIFIED",
-    "count": 1
+    "count": 18
   }
 ]

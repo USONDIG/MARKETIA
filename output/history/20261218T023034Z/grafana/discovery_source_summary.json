@@ -1,18 +1,14 @@
 [
   {
     "source": "ARBEITNOW",
-    "count": 678
-  },
-  {
-    "source": "BODACC",
-    "count": 25
+    "count": 725
   },
   {
     "source": "GDELT",
-    "count": 49
+    "count": 30
   },
   {
     "source": "TED",
-    "count": 248
+    "count": 245
   }
 ]
