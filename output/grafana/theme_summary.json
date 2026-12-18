@@ -1,30 +1,14 @@
 [
   {
-    "business_theme": "Achat de nouveaux serveurs / compute",
-    "count": 1
-  },
-  {
     "business_theme": "Besoin infrastructure à qualifier",
-    "count": 6
-  },
-  {
-    "business_theme": "GPU / IA / HPC",
-    "count": 16
-  },
-  {
-    "business_theme": "Renfort de compétences / recrutement IT",
-    "count": 2
-  },
-  {
-    "business_theme": "Renouvellement / changement d'infrastructure",
-    "count": 1
+    "count": 10
   },
   {
     "business_theme": "Réseau / datacenter",
-    "count": 4
+    "count": 1
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 8
+    "count": 6
   }
 ]

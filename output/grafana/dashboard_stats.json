@@ -1,17 +1,17 @@
 [
   {
-    "generated_at": "2026-12-18T02:30:34Z",
+    "generated_at": "2026-12-18T11:33:38Z",
     "target_rule": "Industry + commerce + services + public administration, FR, 50+ salaries",
     "discovery_entities": 1000,
     "discovery_high": 0,
-    "discovery_medium": 246,
-    "identified_or_better": 93,
-    "qualified_from_discovery": 18,
-    "opportunities": 38,
+    "discovery_medium": 248,
+    "identified_or_better": 1,
+    "qualified_from_discovery": 1,
+    "opportunities": 17,
     "critical": 0,
     "hot": 0,
     "warm": 0,
-    "avg_score": 19.12,
+    "avg_score": 3.98,
     "events": 2500,
     "signals": 5000
   }

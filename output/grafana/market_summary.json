@@ -1,26 +1,10 @@
 [
   {
-    "label": "FinOps / Cloud Repatriation",
-    "count": 1
-  },
-  {
-    "label": "GPU / HPC / IA",
-    "count": 5
-  },
-  {
-    "label": "Recrutement Infrastructure / IA",
-    "count": 8
-  },
-  {
     "label": "Reseau Datacenter",
-    "count": 16
-  },
-  {
-    "label": "Serveurs / Compute",
-    "count": 7
+    "count": 2
   },
   {
     "label": "Stockage / Backup",
-    "count": 16
+    "count": 3
   }
 ]
