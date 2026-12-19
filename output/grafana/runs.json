@@ -1,7 +1,7 @@
 [
   {
     "source": "arbeitnow",
-    "last_run": "2026-12-18T21:14:45.484164+00:00",
+    "last_run": "2026-12-19T02:21:26.103006+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 1500,
@@ -9,7 +9,7 @@
   },
   {
     "source": "boamp",
-    "last_run": "2026-12-18T21:14:45.482839+00:00",
+    "last_run": "2026-12-19T02:21:26.101750+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 0,
@@ -17,7 +17,7 @@
   },
   {
     "source": "bodacc",
-    "last_run": "2026-12-18T21:14:45.483261+00:00",
+    "last_run": "2026-12-19T02:21:26.102146+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 1000,
@@ -25,15 +25,15 @@
   },
   {
     "source": "gdelt",
-    "last_run": "2026-12-18T21:14:45.484623+00:00",
+    "last_run": "2026-12-19T02:21:26.103417+00:00",
     "last_status": "OK",
     "records_seen": 0,
-    "records_saved": 250,
+    "records_saved": 0,
     "error": null
   },
   {
     "source": "ted",
-    "last_run": "2026-12-18T21:14:45.483707+00:00",
+    "last_run": "2026-12-19T02:21:26.102576+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 100,
