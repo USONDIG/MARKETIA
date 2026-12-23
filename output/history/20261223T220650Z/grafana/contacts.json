@@ -1,0 +1,38 @@
+[
+  {
+    "entity_key": "440410884",
+    "siren": "440410884",
+    "company_name": "GROUPE SEB RETAILING, GROUPE SEB FRANCE",
+    "full_name": "André Gruffat",
+    "job_title": "Directeur achats IT",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://fr.linkedin.com/in/andr%C3%A9-gruffat-7ab72b105",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://fr.linkedin.com/in/andr%C3%A9-gruffat-7ab72b105",
+    "confidence": 74.0,
+    "verified_at": "2026-12-23T12:31:42.490076+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-23T12:31:42.490158+00:00"
+  },
+  {
+    "entity_key": "414642272",
+    "siren": "414642272",
+    "company_name": "XPO LOGISTICS CENTRE FRANCE, XPO DISTRIBUTION EUROPE FRANCE",
+    "full_name": "Jason Hubbard",
+    "job_title": "IT Procurement Manager",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://www.linkedin.com/in/jason-hubbard-44663713b",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://www.linkedin.com/in/jason-hubbard-44663713b",
+    "confidence": 74.0,
+    "verified_at": "2026-12-23T12:27:55.082055+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-23T12:27:55.082111+00:00"
+  }
+]
