@@ -1,0 +1,38 @@
+[
+  {
+    "entity_key": "534980537",
+    "siren": "534980537",
+    "company_name": "GPV FRANCE, OCCITANE ENVELOPPES",
+    "full_name": "Michael Go",
+    "job_title": "IT Procurement Manager",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://www.linkedin.com/in/michael-go-1772a016",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://www.linkedin.com/in/michael-go-1772a016",
+    "confidence": 74.0,
+    "verified_at": "2026-12-24T03:28:09.044372+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-24T03:28:09.044423+00:00"
+  },
+  {
+    "entity_key": "414642272",
+    "siren": "414642272",
+    "company_name": "XPO LOGISTICS CENTRE FRANCE, XPO DISTRIBUTION EUROPE FRANCE",
+    "full_name": "Javier Morales",
+    "job_title": "Category Manager IT",
+    "role_class": "BUYER",
+    "relevance_score": 85.0,
+    "linkedin_url": "https://www.linkedin.com/in/javier-morales-410380106",
+    "professional_email": null,
+    "professional_phone": null,
+    "source_name": "LinkedIn public search",
+    "source_url": "https://www.linkedin.com/in/javier-morales-410380106",
+    "confidence": 74.0,
+    "verified_at": "2026-12-24T03:26:37.610874+00:00",
+    "status": "CONTACT_CONFIRMED",
+    "updated_at": "2026-12-24T03:26:37.610928+00:00"
+  }
+]
