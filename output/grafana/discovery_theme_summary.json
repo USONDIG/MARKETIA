@@ -9,11 +9,11 @@
   },
   {
     "business_theme": "Besoin infrastructure à qualifier",
-    "count": 97
+    "count": 95
   },
   {
     "business_theme": "GPU / IA / HPC",
-    "count": 172
+    "count": 169
   },
   {
     "business_theme": "Migration / rapatriement cloud",
@@ -29,7 +29,7 @@
   },
   {
     "business_theme": "Renfort de compétences / recrutement IT",
-    "count": 52
+    "count": 53
   },
   {
     "business_theme": "Renouvellement / changement d'infrastructure",
@@ -41,11 +41,11 @@
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 255
+    "count": 257
   },
   {
     "business_theme": "Support / maintenance / services managés",
-    "count": 38
+    "count": 40
   },
   {
     "business_theme": "Virtualisation / cloud privé / HCI",
