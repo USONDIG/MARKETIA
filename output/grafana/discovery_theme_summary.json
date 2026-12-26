@@ -13,7 +13,7 @@
   },
   {
     "business_theme": "GPU / IA / HPC",
-    "count": 169
+    "count": 171
   },
   {
     "business_theme": "Migration / rapatriement cloud",
@@ -29,7 +29,7 @@
   },
   {
     "business_theme": "Renfort de compétences / recrutement IT",
-    "count": 53
+    "count": 51
   },
   {
     "business_theme": "Renouvellement / changement d'infrastructure",
@@ -37,18 +37,18 @@
   },
   {
     "business_theme": "Réseau / datacenter",
-    "count": 61
+    "count": 57
   },
   {
     "business_theme": "Stockage / sauvegarde / PRA",
-    "count": 257
+    "count": 259
   },
   {
     "business_theme": "Support / maintenance / services managés",
-    "count": 40
+    "count": 41
   },
   {
     "business_theme": "Virtualisation / cloud privé / HCI",
-    "count": 6
+    "count": 7
   }
 ]
