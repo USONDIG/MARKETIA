@@ -1,15 +1,15 @@
 [
   {
     "source": "arbeitnow",
-    "last_run": "2026-11-29T14:22:51.210633+00:00",
+    "last_run": "2026-12-29T22:48:02.204460+00:00",
     "last_status": "OK",
     "records_seen": 0,
-    "records_saved": 1461,
+    "records_saved": 1457,
     "error": null
   },
   {
     "source": "boamp",
-    "last_run": "2026-11-29T14:22:51.209424+00:00",
+    "last_run": "2026-12-29T22:48:02.203644+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 0,
@@ -17,23 +17,23 @@
   },
   {
     "source": "bodacc",
-    "last_run": "2026-11-29T14:22:51.209817+00:00",
+    "last_run": "2026-12-29T22:48:02.203931+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 1000,
+    "error": null
+  },
+  {
+    "source": "gdelt",
+    "last_run": "2026-12-29T22:48:02.204704+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 0,
     "error": null
   },
   {
-    "source": "gdelt",
-    "last_run": "2026-11-29T14:22:51.211007+00:00",
-    "last_status": "OK",
-    "records_seen": 0,
-    "records_saved": 250,
-    "error": null
-  },
-  {
     "source": "ted",
-    "last_run": "2026-11-29T14:22:51.210250+00:00",
+    "last_run": "2026-12-29T22:48:02.204187+00:00",
     "last_status": "OK",
     "records_seen": 0,
     "records_saved": 100,
