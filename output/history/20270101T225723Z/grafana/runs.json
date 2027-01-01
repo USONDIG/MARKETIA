@@ -1,0 +1,42 @@
+[
+  {
+    "source": "arbeitnow",
+    "last_run": "2027-01-01T22:53:11.326994+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 1351,
+    "error": null
+  },
+  {
+    "source": "boamp",
+    "last_run": "2027-01-01T22:53:11.322575+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 0,
+    "error": null
+  },
+  {
+    "source": "bodacc",
+    "last_run": "2027-01-01T22:53:11.325363+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 1000,
+    "error": null
+  },
+  {
+    "source": "gdelt",
+    "last_run": "2027-01-01T22:53:11.327457+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 0,
+    "error": null
+  },
+  {
+    "source": "ted",
+    "last_run": "2027-01-01T22:53:11.326576+00:00",
+    "last_status": "OK",
+    "records_seen": 0,
+    "records_saved": 100,
+    "error": null
+  }
+]
